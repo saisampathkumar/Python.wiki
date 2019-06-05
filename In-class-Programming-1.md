@@ -72,8 +72,7 @@ The below code explains how a word is being replaced and concatenated with an ex
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP1/Documentation/Reverse.PNG)
 ***
 # Video:
+[VIDEO LINK](https://www.youtube.com/watch?v=9PpLWH4EUjU&t=183s)
 
-***
 ## Team partner Wiki link:
-
 [Anvesh Mandadi ICP1 Wiki Page](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/wiki/ICP1)
