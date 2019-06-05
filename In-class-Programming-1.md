@@ -32,7 +32,7 @@ The main objective of this ICP are:
 * In Python version 2 we don't need to use parenthesis in the print function i.e., print "Welcome to python" is the syntax used for print function in version 2. Whereas in Version 3 parenthesis have to be included in the print function i.e., print("Welcome to Python!")
 
 * In Python version 2 all types are ASCII, whereas in Version 3 all types are of UNICODE
-
+***
 ## 2. Take two numbers from the user and perform arithmetic operations on them:
 
 **CODE:**
@@ -46,8 +46,8 @@ The below code describes how to perform arithmetic operations like addition, sub
 The picture describes the output of the above code
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP1/Documentation/Arthematic%20Operations.PNG)
-
-## 3 Delete at least 2 characters, reverse the resultant string and print it:
+***
+## 3. Delete at least 2 characters, reverse the resultant string and print it:
 
 **CODE:**
 
@@ -58,8 +58,8 @@ The below code describes the deletion of the last two characters of a string whi
 **OUTPUT:**
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP1/Documentation/Reverse.PNG)
-
-## 4 Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
+***
+## 4. Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
 
 **CODE:**
 
@@ -70,5 +70,10 @@ The below code explains how a word is being replaced and concatenated with an ex
 **OUTPUT:**
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP1/Documentation/Reverse.PNG)
-
+***
 # Video:
+
+***
+## Team partner Wiki link:
+
+[Anvesh Mandadi ICP1 Wiki Page](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/wiki/ICP1)
