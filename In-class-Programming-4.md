@@ -20,60 +20,54 @@
 ***
 ## Objective:
 
-### 1. Create a class Employee and then do the following
+1. find the correlation between ‘survived’ (target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?
 
-a. Create a data member to count the number of Employees
-b. Create a constructor to initialize name, family, salary, department
-c. Create a function to average salary
-d. Create a Fulltime Employee class and it should inherit the properties of Employee class
-e. Create the instances of Fulltime Employee class and Employee class and call their member functions.
+2. Implementing a Naïve Bayes method using the sci-kit-learn library
 
-### 2. Web scraping
-Write a simple program that parses a Wiki page 
-mentioned below and follows the instructions:
-https://en.wikipedia.org/wiki/Deep_learning
-a. Print out the title of page
-b. Find all the links in the page (‘a’ tag)
-c. Iterate over each tag(above) then return the link using attribute "href" using get
+3. Implement a linear SVM method using the 
 
-### 3. Numpy
-
-Using NumPy create a random vector of size 15 having only Integers in the range 1-20. 
-Write a program to replace the maximum value in the vector by 0.
-
-## 1. Employee and Full-time Employee Class:
-
-## CODE:
-
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/EmpCode1.PNG)
-
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/EmpCode2.PNG)
-
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/EmpCode3.PNG)
-
-## OUTPUT:
-
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Emp%20Output.PNG)
+4. Use the SVM with RBF kernel on the same dataset. How the result changed?
 
 ***
 
-## 2. Web scraping:
-
-## CODE: 
-
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Web%20Scrappers%20Code.PNG)
-
-## OUTPUT:
-
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Web%20Scrappers%20Output.PNG)
-
-## 3. NUMPY
+## 1. CO-RELATION:
 
 ## CODE:
 
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/NumpyCode.PNG)
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Preprocessing%20EDA.PNG)
 
 ## OUTPUT:
 
-![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Numpy%20Output.PNG)
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Preprocessing%20EDA%20Output.PNG)
 
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Preprocessing%20EDA%20Output%202.PNG)
+
+## 2. NAIVE BAYES:
+
+## CODE:
+
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Naive%20Code.PNG)
+
+## OUTPUT:
+
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Naive%20test%20accuracy.PNG)
+
+## 3. SVM:
+
+## CODE:
+
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/svm%20cODE.PNG)
+
+## OUTPUT:
+
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/svm%20ACCURACY.PNG)
+
+## 4. SVM with RBF Kernel:
+
+## CODE:
+
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/rbf%20kernal%20Code.PNG)
+
+## OUTPUT:
+
+![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/rbf%20kernal%20accuracy.PNG)
