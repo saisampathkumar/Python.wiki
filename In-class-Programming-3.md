@@ -91,7 +91,7 @@ NumPy is the fundamental package for scientific computing with Python. It contai
 
 ## VIDEO:
 
-https://github.com/saisampathkumar/Python
+https://youtu.be/1YpQDBuvuyo
 
 ***
 ## Reference:
