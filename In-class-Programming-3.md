@@ -88,6 +88,12 @@ NumPy is the fundamental package for scientific computing with Python. It contai
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Numpy%20Output.PNG)
 ***
+
+## VIDEO:
+
+https://github.com/saisampathkumar/Python
+
+***
 ## Reference:
 
 https://elitedatascience.com/python-web-scraping-libraries
