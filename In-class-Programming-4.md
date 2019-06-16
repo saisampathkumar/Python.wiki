@@ -43,7 +43,7 @@ Bellow code describes the Co-relation between 'Sex' column and 'Survived' column
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Preprocessing%20EDA%20Output.PNG)
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Preprocessing%20EDA%20Output%202.PNG)
-
+***
 ## 2. NAIVE BAYES:
 
 ## CODE:
@@ -57,7 +57,7 @@ The Bellow code explains how the provided data is divided and used to train the 
 ## OUTPUT:
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/Naive%20test%20accuracy.PNG)
-
+***
 ## 3. SVM:
 
 ## CODE:
@@ -71,7 +71,7 @@ The Bellow code explains how the provided data is divided and used to train the 
 ## OUTPUT:
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP4/Documentation/svm%20ACCURACY.PNG)
-
+***
 ## 4. SVM with RBF Kernel:
 
 ## CODE:
