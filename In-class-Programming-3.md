@@ -75,7 +75,7 @@ The bellow code describes the process of getting the HTML file and considering e
 ## OUTPUT:
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Web%20Scrappers%20Output.PNG)
-
+***
 ## 3. NUMPY
 
 ## CODE:
@@ -87,7 +87,6 @@ NumPy is the fundamental package for scientific computing with Python. It contai
 ## OUTPUT:
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Numpy%20Output.PNG)
-
 ***
 ## Reference:
 
