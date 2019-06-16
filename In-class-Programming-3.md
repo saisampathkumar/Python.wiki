@@ -50,6 +50,8 @@ Write a program to replace the maximum value in the vector by 0.
 
 ## CODE:
 
+Bellow code describes the creation of Employee class (Base Class) and full-time Employee class (Derived Class). I have created a Base class which is being inherited by a derived class with two functions in it. Both classes will be initiated with predefined constructors and shown the usage of the classes through the instance variable.
+
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/EmpCode1.PNG)
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/EmpCode2.PNG)
@@ -66,6 +68,8 @@ Write a program to replace the maximum value in the vector by 0.
 
 ## CODE: 
 
+The bellow code describes the process of getting the HTML file and considering each anchor tag to extract the link assigned to that tag
+
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/Web%20Scrappers%20Code.PNG)
 
 ## OUTPUT:
@@ -75,6 +79,8 @@ Write a program to replace the maximum value in the vector by 0.
 ## 3. NUMPY
 
 ## CODE:
+
+NumPy is the fundamental package for scientific computing with Python. It contains among other things a powerful N-dimensional array object, sophisticated (broadcasting) functions, tools for integrating C/C++ and Fortran code, useful linear algebra, Fourier transform, and random number capabilities. The following code describes the process of generating a random array of 15 elements from 1 to 20 and replacing the highest number using 'where' condition.
 
 ![](https://github.com/saisampathkumar/Python/blob/master/ICP3/Documentation/NumpyCode.PNG)
 
