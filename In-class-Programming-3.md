@@ -1,8 +1,4 @@
-**Name**: Sai Sampath Kumar Raigiri
 
-**Class Id**: 32
-
-**Mail Id**: srtwr@mail.umkc.edu
 **Name**: Sai Sampath Kumar Raigiri
 
 **Class Id**: 32
